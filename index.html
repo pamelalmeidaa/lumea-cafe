@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumea Café | Sabores que aquecem a alma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <!--- Header -->
+        <h1>Luméa Café</h1>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>  
+                <li><a href="#especialidades">Especialidades</a></li>
+                <li><a href="#cantinho">Cantinho da Leitura</a></li>
+                <li><a href="#contato">Contato</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+            <!--- Hero  -->
+        <section id="hero" class="hero">
+    <div class="hero-text">
+        <h2>Luméa Café</h2>
+        <p>Sabores que aquecem a alma.</p>
+        <p>Cafés especiais, livros e momentos inesquecíveis</p>
+        <button id="btnConhecer">Conheça nossos cafés</button>
+    </div>
+
+    <div class="hero-image">
+        <img src="imagens/cafe.jpg" alt="Xícara de café sobre uma mesa de madeira">
+    </div>
+        </section>
+
+            <!--- Sobre -->
+       
+           <section id ="sobre" >
+            <h2> Sobre a Luméa Café</h2>
+            <p>Bem-vindo à Luméa Café, um refúgio acolhedor para os amantes de café e literatura. Aqui, cada xícara é uma experiência única, cuidadosamente preparada para despertar os sentidos e aquecer a alma. Nosso espaço é projetado para oferecer conforto e inspiração, tornando-se o lugar perfeito para relaxar, ler um bom livro ou simplesmente desfrutar de uma conversa agradável.</p>
+        </section>
+
+            
+            <!--- Especialidades -->
+        <section id="especialidades">
+            <h2>Nossas Especialidades</h2>
+
+
+        <div class="cards">
+            <article>
+            <h3>Aurora Latte</h3>
+            <p>Espresso, leite vaporizado e canela.</p>
+            </article>
+
+
+            <article>
+            <h3>Entre Páginas</h3>
+            <p>Cappuccino cremoso com chocolate.</p>
+            </article>
+
+            <article>
+            <h3>Brisa do campo</h3>
+            <p>Café filtrado especial.</p>
+            </article>
+        </div>
+        </section>
+
+            <!--- Cantinho da Leitura -->
+        <section id="cantinho">
+        <h2>Cantinho da Leitura</h2>
+        <p>Traga um livro, leve outro. Nosso Cantinho da Leitura incentiva a troca de histórias e cria um ambiente ainda mais acolhedor para nossos visitantes.</p>
+        </section>
+
+        
+            <!--- Contato -->
+        <section id="contato">
+        <h2>Contato</h2>
+        <div class="container">
+            <form action="#">
+
+                <label for="nome"> Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required> 
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem" required></textarea>
+
+            <button type="submit">Enviar</button>
+            </form>
+        </div>
+        </section>
+        
+
+
+            <!--- Localização -->
+        <section id="localizacao">
+
+        <H2>Encontre uma unidade</H2>
+        <p>Localize uma unidade pelo CEP</p>
+        <label for="cep">CEP:</label>
+        <input type="text" id="cep"placeholder="00000-000">
+
+        <button id="buscarCep">Buscar</button> 
+
+        <div id="resultadoCep"></div>
+        </section>
+
+
+    
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+            <!--- Footer -->
+    <footer>
+        <p>&copy; 2026 Luméa Café. Todos os direitos reservados.</p>
+        <p>São João de Meriti - RJ </p>
+
+        
+    <p>Feito com ☕ e ❤️ para os amantes de café.</p>
+
+    </footer>
+    
+</body>
+</html>
