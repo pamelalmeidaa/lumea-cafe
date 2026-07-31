@@ -70,4 +70,6 @@ GitHub:
 https://github.com/pamelalmeidaa
 ---
 ## 📄 Licença
-Projeto desenvolvido para fins educacionais no programa **MaisPraTi**. certo ?
+Projeto desenvolvido para fins educacionais no programa **MaisPraTi**.
+
+
