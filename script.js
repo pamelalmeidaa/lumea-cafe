@@ -2,6 +2,7 @@ const cepInput = document.getElementById("cep");
 const botaoBuscar = document.getElementById("buscarCep");
 const resultado = document.getElementById("resultadoCep");
 const btnConhecer = document.getElementById("btnConhecer");
+const formContato = document.querySelector("#contato form");
 
 botaoBuscar.addEventListener("click", buscarCep);
 
@@ -10,6 +11,12 @@ btnConhecer.addEventListener("click", () => {
     document.getElementById("especialidades").scrollIntoView({
         behavior: "smooth"
     });
+});
+
+formContato.addEventListener("submit", (e) => {
+    e.preventDefault();
+    formContato.reset();
+    alert("Obrigado pela mensagem! Em breve entraremos em contato.");
 });
 
 async function buscarCep() {
